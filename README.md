@@ -1,4 +1,4 @@
-<img src="logo/logo_lncc.png" alt="LNCC logo" width="130">
+<img src="logo/logo_lncc.png" alt="LNCC logo" width="230">
 
 # Fundamentos de Modelagem
 ### Foundations of Mathematical Modeling
